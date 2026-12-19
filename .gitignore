@@ -1,0 +1,4 @@
+__pycache__/
+*.asv
+run_all_log.txt
+*.odb
